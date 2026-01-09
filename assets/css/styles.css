@@ -1,0 +1,252 @@
+.text-blue {
+  color: #163b5e !important;
+}
+
+.text-yellow {
+  color: #f6ce53;
+}
+
+.border-top {
+  border-top-color: #ccc !important;
+}
+
+footer {
+  color: var(--mg_white);
+  background-color: var(--mg_dark);
+  margin-top: auto; /* Pushes the footer to the bottom */
+  font-size: 14px;
+}
+footer .yellow-text {
+  color: #f6ce53;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+footer a {
+  color: var(--mg_white);
+}
+footer a:hover {
+  color: var(--mg_light);
+}
+footer ul li {
+  margin-bottom: 1rem;
+}
+footer ul li.btn {
+  display: none;
+}
+html {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh; /* Fallback for browsers that don't support dvh */
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+
+a {
+  color: #163b5e;
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+@media (min-width: 1280px) {
+  img.logo {
+    height: 75px;
+    width: auto;
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Merriweather", serif;
+  font-weight: 400;
+}
+
+h1 {
+  color: #163b5e;
+}
+
+h2 {
+  line-height: 1.5;
+}
+
+.align-middle {
+  display: flex;
+  align-items: center; /*Aligns vertically center */
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1140px !important;
+}
+
+nav a {
+  margin-right: 20px;
+}
+nav a:last-child {
+  margin-right: 0;
+}
+nav .blue-background {
+  color: #fff;
+  height: 0px;
+  border-top: 40px solid #163b5e;
+  border-left: 20px solid white;
+  display: inline-block;
+}
+nav .blue-background .bb-content {
+  margin-top: -36px;
+}
+nav .blue-background a {
+  color: #fff;
+  margin-right: auto;
+}
+nav a {
+  font-weight: 400;
+}
+@media (min-width: 768px) and (max-width: 1279px) {
+  nav a {
+    font-size: 12px;
+  }
+}
+nav .list-inline {
+  margin-bottom: 0;
+}
+nav .list-inline li {
+  display: inline-block;
+  margin-right: 1rem;
+}
+nav .list-inline li:last-child {
+  margin-right: 0;
+}
+nav .align-middle-right {
+  display: flex;
+  align-items: center; /*Aligns vertically center */
+  justify-content: right; /*Aligns horizontally center */
+}
+nav .bi-list::before {
+  font-size: 30px;
+}
+
+.btn-yellow,
+.btn-yellow:hover {
+  color: #163b5e;
+  border-color: #f6ce53;
+  background-color: #f6ce53;
+}
+
+.btn-blue,
+.btn-blue:hover {
+  color: #fff;
+  border-color: #163b5e;
+  background-color: #163b5e;
+}
+
+.background-white {
+  background-color: white;
+}
+
+/* hero */
+.row.hero {
+  background-position: center top;
+  background-size: 200% auto;
+}
+@media (min-width: 768px) {
+  .row.hero {
+    background-size: 100% auto;
+  }
+}
+.row.hero h1 {
+  color: #f6ce53;
+  display: inline-block;
+}
+.row.hero h1 span.border-image:after {
+  content: "";
+  display: block;
+  height: 8px;
+  background-image: url(../images/h1-border-bottom.png);
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: 50%;
+}
+.row.hero h2 {
+  color: #163b5e;
+}
+
+.our-services {
+  background-color: #163b5e;
+}
+.our-services h2 {
+  color: white;
+}
+.our-services a {
+  display: block;
+  text-decoration: none;
+  color: #fff;
+}
+.our-services .hero-link {
+  display: flex;
+  align-items: center; /*Aligns vertically center */
+  justify-content: center; /*Aligns horizontally center */
+  flex-direction: column;
+}
+.our-services .hero-link img {
+  width: auto;
+  height: auto;
+}
+.our-services .hero-link div {
+  width: 100%;
+}
+@media (min-width: 992px) {
+  .our-services .hero-link {
+    min-height: 150px;
+  }
+}
+
+.get-in-touch {
+  text-align: center;
+}
+.get-in-touch h2 {
+  color: #fff;
+}
+.get-in-touch p {
+  color: #fff;
+}
+.get-in-touch form {
+  text-align: left;
+}
+
+footer {
+  color: white;
+  background-color: #163b5e;
+}
+footer a {
+  color: white;
+}
+footer h2 {
+  font-size: 1.5rem;
+  color: #f6ce53;
+}
+
+.offcanvas-nav li {
+  margin-bottom: 1rem;
+}
+.offcanvas-nav li .btn {
+  text-align: center;
+}
+
+/*# sourceMappingURL=styles.css.map */

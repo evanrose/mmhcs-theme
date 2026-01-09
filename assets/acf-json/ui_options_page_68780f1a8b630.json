@@ -1,0 +1,26 @@
+{
+    "key": "ui_options_page_68780f1a8b630",
+    "title": "MMHCS Options",
+    "active": true,
+    "menu_order": 0,
+    "page_title": "MMHCS Options",
+    "menu_slug": "mmhcs-options",
+    "parent_slug": "none",
+    "advanced_configuration": 1,
+    "icon_url": "",
+    "menu_title": "",
+    "position": "",
+    "redirect": 0,
+    "description": "",
+    "menu_icon": {
+        "type": "dashicons",
+        "value": "dashicons-beer"
+    },
+    "update_button": "Update",
+    "updated_message": "Options Updated",
+    "capability": "edit_posts",
+    "data_storage": "options",
+    "post_id": "",
+    "autoload": 0,
+    "modified": 1756312807
+}

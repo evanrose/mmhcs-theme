@@ -1,0 +1,28 @@
+footer {
+  color: var(--mg_white);
+  background-color: var(--mg_dark);
+  margin-top: auto; /* Pushes the footer to the bottom */
+  font-size: 14px;
+  .yellow-text {
+    color: $yellow;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    display: inline-block;
+  }
+  a {
+    color: var(--mg_white);
+    &:hover {
+      color: var(--mg_light);
+    }
+  }
+  ul {
+    li {
+      margin-bottom: 1rem;
+      &.btn {
+        display: none;
+      }
+    }
+  }
+  .contact-details .row div {
+  }
+}
